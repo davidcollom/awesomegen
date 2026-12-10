@@ -17,7 +17,7 @@ require (
 	github.com/hashicorp/go-retryablehttp v0.7.8
 	github.com/invopop/jsonschema v0.14.0
 	github.com/jonboulle/clockwork v0.5.0
-	github.com/nao1215/markdown v1.1.3
+	github.com/nao1215/markdown v1.3.0
 	github.com/spf13/cobra v1.10.2
 	github.com/stoewer/go-strcase v1.4.0
 	github.com/stretchr/testify v1.12.1
